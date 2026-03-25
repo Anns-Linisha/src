@@ -1,0 +1,165 @@
+/* AdminUsers.css */
+
+.admin-users-container {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: transparent;
+}
+
+
+.admin-users-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+
+.admin-users-header h2 {
+    color: var(--neu-text);
+    font-size: 3rem;
+    margin: 0;
+    font-weight: 800;
+}
+
+.role-filters {
+    display: flex;
+    background: var(--neu-bg);
+    padding: 10px;
+    border-radius: 20px;
+    gap: 12px;
+    box-shadow: var(--neu-inset);
+}
+
+.role-filters button {
+    background: transparent;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 14px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--neu-text);
+    opacity: 0.6;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.role-filters button.active {
+    background: var(--neu-bg);
+    opacity: 1;
+    box-shadow: var(--neu-outset);
+    color: var(--neu-accent);
+}
+
+.loading-state {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.2rem;
+    color: #64748b;
+}
+
+.table-wrapper {
+    background: var(--neu-bg);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--neu-outset);
+    overflow-x: auto;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 1.5rem;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.users-table th {
+    background: transparent;
+    padding: 1.5rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--neu-text);
+    opacity: 0.5;
+    font-weight: 800;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.users-table td {
+    padding: 1.75rem 1.5rem;
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+    color: var(--neu-text);
+    font-size: 1rem;
+}
+
+.users-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.users-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.user-name {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem !important;
+    color: #64748b;
+    font-style: italic;
+}
+
+.role-badge {
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.role-badge.student {
+    background: #eef2ff;
+    color: #4338ca;
+}
+
+.role-badge.alumni {
+    background: #fdf2f8;
+    color: #be185d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .admin-users-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .users-table th,
+    .users-table td {
+        padding: 0.75rem 1rem;
+    }
+}
+
+.remove-btn {
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.remove-btn:hover {
+    background: #fca5a5;
+}
